@@ -1,0 +1,18 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+venv/
+.venv/
+anime_tracker.db
+cache/
+eda_output/
+node_modules/
+dist/
+build/
+
+# Machine learning outputs
+results/
+# Keep the trained model in Git if the deployed app needs it.
+!models/
+!models/anime_rating_model.joblib

@@ -1,0 +1,10 @@
+*.py
+requirements.txt
+cache
+eda_output
+venv
+.env
+anime_tracker.db
+
+models
+results

@@ -1,0 +1,8 @@
+requests
+pandas
+numpy
+pydantic
+pydantic-settings
+scikit-learn
+joblib
+streamlit
